@@ -1,0 +1,28 @@
+# PlanWithConstraints.action
+# Request a motion plan to reach a goal pose while respecting a set of geometric constraints.
+
+# --------------------
+# Request
+# --------------------
+GeometricConstraintArray constraints
+
+moveit_msgs/MotionPlanRequest motion_plan_request
+
+#  if true, enable logging
+bool verbose
+---
+
+# --------------------
+# Result
+# --------------------
+moveit_msgs/MotionPlanResponse motion_plan_response
+PlanningInfo info
+
+---
+
+# --------------------
+# Feedback
+# --------------------
+# Optional free-form status and progress indication.
+string status
+float32 progress
